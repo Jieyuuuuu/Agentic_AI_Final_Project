@@ -1,0 +1,32 @@
+# Environment variables (NEVER push API keys)
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Generated debate data files (large, auto-generated per session)
+debate_data_*.md
+
+# NiceGUI internal cache
+.nicegui/

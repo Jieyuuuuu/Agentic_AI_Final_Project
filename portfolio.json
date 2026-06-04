@@ -1,0 +1,20 @@
+{
+    "cash": 682000.0,
+    "holdings": {
+        "2331": {
+            "shares": 10000,
+            "cost_basis": 31.8
+        }
+    },
+    "history": [
+        {
+            "date": "2024-01-02",
+            "stock_id": "2331",
+            "action": "BUY",
+            "price": 31.8,
+            "shares": 10000,
+            "total_value": 318000.0
+        }
+    ],
+    "current_date": "2024-03-17"
+}
